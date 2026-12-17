@@ -256,12 +256,12 @@ function q10(root) {
       title: "Q10 — 3-Category Marks",
       accent: exact ? C.green : C.ink,
       lines: [
-        { text: `Correct: ${cor} × (+5) = +${cor * 5}`, color: C.green, bold: true },
-        { text: `Wrong: ${wrg} × (−3) = −${wrg * 3}`, color: C.red, bold: true },
-        { text: `No ans: ${blk} × (−2) = −${blk * 2}`, color: "#5b6474", bold: true },
+        { text: `Correct: ${cor} × (+5) = ${cor ? "+" + cor * 5 : "0"}`, color: C.green, bold: true },
+        { text: `Wrong: ${wrg} × (−3) = ${wrg ? "−" + wrg * 3 : "0"}`, color: C.red, bold: true },
+        { text: `No ans: ${blk} × (−2) = ${blk ? "−" + blk * 2 : "0"}`, color: "#5b6474", bold: true },
         { text: "Check count: " + `${cor} + ${wrg} + ${blk} = 15`, sub: true, gap: 2 },
         { text: "Final Score:", bold: true, rule: true },
-        { text: `${cor * 5} − ${wrg * 3} − ${blk * 2} = ${score}`, color: C.green, bold: true, size: 15 },
+        { text: `${cor * 5} − ${wrg * 3} − ${blk * 2} = ${score}`, color: score >= 0 ? C.green : C.red, bold: true, size: 15 },
       ],
       badge: exact ? { text: "✓ Textbook: John gets 6 marks", tone: "ok" } : { text: `Live final score = ${score}`, tone: "info" },
     });
@@ -432,7 +432,7 @@ function q13(root) {
     rect(svg, 42 + wC2, 194, wW2, 30, { rx: 5, fill: C.redSoft, stroke: C.red, "stroke-width": 1.6 });
     if (wC2 > 55) txt(svg, 42 + wC2 / 2, 209, `${c2} Right (+${c2 * 7})`, { fill: C.green, "font-weight": 700, "font-size": 11.5 });
     if (wW2 > 55) txt(svg, 42 + wC2 + wW2 / 2, 209, `${w2} Wrong (−${w2 * 5})`, { fill: C.red, "font-weight": 700, "font-size": 11.5 });
-    txt(svg, 212, 241, `Attempt 2 Subtotal = ${c2 * 7} − ${w2 * 5} = ${m2 >= 0 ? "+" : ""}${m2} marks`, { fill: "#9a5d00", "font-weight": 700, "font-size": 12.2 });
+    txt(svg, 212, 241, `Attempt 2 Subtotal = ${c2 * 7} − ${w2 * 5} = ${m2 > 0 ? "+" : ""}${m2} marks`, { fill: "#9a5d00", "font-weight": 700, "font-size": 12.2 });
 
     // Grand total banner
     rect(svg, 48, 268, 328, 34, { rx: 9, fill: C.greenSoft, stroke: C.green, "stroke-width": 1.8 });
@@ -599,7 +599,7 @@ function q17(root) {
     }
     S("circle", { cx: X(posTommy), cy: yT, r: 9, fill: C.pink, stroke: "#fff", "stroke-width": 2.2 }, svg);
     txt(svg, X(posTommy), yT, "T", { fill: "#fff", "font-weight": 700, "font-size": 10.5 });
-    txt(svg, 212, 260, `Tommy (0.8 m/s): walked ${Math.round(dTommy)} / 1200 m  (pos ${Math.round(posTommy) >= 0 ? "+" : ""}${Math.round(posTommy)} m)`, {
+    txt(svg, 212, 260, `Tommy (0.8 m/s): walked ${Math.round(dTommy)} / 1200 m  (pos ${Math.round(posTommy) > 0 ? "+" : ""}${Math.round(posTommy)} m)`, {
       fill: C.pink, "font-weight": 700, "font-size": 12,
     });
     txt(svg, 212, 286, t === 1000 ? "At t = 1000 s: Jack arrives at Cinema, Tommy is 400 m away!" : `Clock: t = ${t} s`, {
