@@ -10,7 +10,8 @@ export const SOLUTIONS = [
     id: "q1",
     boxes: [
       { steps: [
-        t("The difference $= 34 - (-8) = \\underline{42^\\circ\\text{C}}$"),
+        t("The difference $= 34 - (-8)$"),
+        t("$= \\underline{42^\\circ\\text{C}}$"),
       ] },
     ],
   },
@@ -19,7 +20,8 @@ export const SOLUTIONS = [
     boxes: [
       { steps: [
         t("Difference $= 87 - (-25)$"),
-        t("$= 87 + 25 = \\underline{112^\\circ\\text{C}}$"),
+        t("$= 87 + 25$"),
+        t("$= \\underline{112^\\circ\\text{C}}$"),
       ] },
     ],
   },
@@ -27,8 +29,10 @@ export const SOLUTIONS = [
     id: "q3",
     boxes: [
       { steps: [
-        t("(a) Temperature in Hong Kong $= -7 + 13 = \\underline{+6^\\circ\\text{C}}$"),
-        t("(b) Difference $= (6 - 2) - (-7 + 5) = 4 - (-2) = \\underline{+6^\\circ\\text{C}}$"),
+        t("(a) Temperature in Hong Kong $= -7 + 13$"),
+        t("$= \\underline{+6^\\circ\\text{C}}$"),
+        t("(b) Difference $= (6 - 2) - (-7 + 5)$"),
+        t("$= 4 - (-2) = \\underline{+6^\\circ\\text{C}}$"),
       ] },
     ],
   },
@@ -36,7 +40,8 @@ export const SOLUTIONS = [
     id: "q4",
     boxes: [
       { steps: [
-        t("The distance fallen $= 946 - (-184) = \\underline{1130\\,\\text{m}}$"),
+        t("The distance fallen $= 946 - (-184)$"),
+        t("$= \\underline{1130\\,\\text{m}}$"),
       ] },
     ],
   },
@@ -44,10 +49,12 @@ export const SOLUTIONS = [
     id: "q5",
     boxes: [
       { steps: [
-        t("Original distance $= 10 - (-15) = \\underline{25\\,\\text{m}}$"),
+        t("Original distance $= 10 - (-15)$"),
+        t("$= \\underline{25\\,\\text{m}}$"),
         t("Bird: $10 - 5 = 5\\,\\text{m}$ above sea level."),
         t("Fish: $-15 - 2 = -17\\,\\text{m}$."),
-        t("New distance $= 5 - (-17) = \\underline{22\\,\\text{m}}$"),
+        t("New distance $= 5 - (-17)$"),
+        t("$= \\underline{22\\,\\text{m}}$"),
       ] },
     ],
   },
@@ -66,11 +73,14 @@ export const SOLUTIONS = [
     id: "q7",
     boxes: [
       { steps: [
-        t("(a) Gain $= 150 \\times 2000 - 350\\,000 = -50\\,000$"),
+        t("(a) Gain $= 150 \\times 2000 - 350\\,000$"),
+        t("$= -50\\,000$"),
         t("The loss is $\\underline{\\$50\\,000}$."),
         t("(b) July to November"),
-        t("$= 40\\,000 + 50\\,000 - 100\\,000 - 35\\,000 - 5\\,000 = -50\\,000$"),
-        t("Total loss $= 50\\,000 + 50\\,000 = \\underline{\\$100\\,000}$."),
+        t("$= 40\\,000 + 50\\,000 - 100\\,000 - 35\\,000 - 5\\,000$"),
+        t("$= -50\\,000$"),
+        t("Total loss $= 50\\,000 + 50\\,000$"),
+        t("$= \\underline{\\$100\\,000}$."),
       ] },
     ],
   },
@@ -83,7 +93,8 @@ export const SOLUTIONS = [
         ] },
       { left: 325, w: 253, steps: [
           t("(iii) $(+5) \\times 100 = \\underline{+\\$500}$"),
-          t("(b) $2400 + (-5250) + 500 = -2350$"),
+          t("(b) $2400 + (-5250) + 500$"),
+          t("$= -2350$"),
           t("There is a loss of $\\underline{\\$2350}$."),
         ] },
     ],
@@ -92,8 +103,10 @@ export const SOLUTIONS = [
     id: "q9",
     boxes: [
       { steps: [
-        t("(a) Silvia $= 2(45 - 10) + 10(-1) = \\underline{+60}$"),
-        t("(b) Simon $= 2(12) + (50 - 12)(-1) = \\underline{-14}$"),
+        t("(a) Silvia $= 2(45 - 10) + 10(-1)$"),
+        t("$= \\underline{+60}$"),
+        t("(b) Simon $= 2(12) + (50 - 12)(-1)$"),
+        t("$= \\underline{-14}$"),
       ] },
     ],
   },
@@ -103,7 +116,8 @@ export const SOLUTIONS = [
       { steps: [
         t("Correct $= 6$, incorrect $= 12 - 6 = 6$, blank $= 15 - 12 = 3$"),
         t("Score $= 5(6) + (-3)(6) + (-2)(3)$"),
-        t("$= 30 - 18 - 6 = \\underline{6}$"),
+        t("$= 30 - 18 - 6$"),
+        t("$= \\underline{6}$"),
       ] },
     ],
   },
@@ -140,7 +154,8 @@ export const SOLUTIONS = [
       { steps: [
         t("Wrong: $9$ in the first attempt, $5$ in the second."),
         t("Total $= [11 \\times 10 + (-5) \\times 9] + [4 \\times 7 + (-5) \\times 5]$"),
-        t("$= 65 + 3 = \\underline{68}$"),
+        t("$= 65 + 3$"),
+        t("$= \\underline{68}$"),
       ] },
     ],
   },
@@ -148,8 +163,12 @@ export const SOLUTIONS = [
     id: "q14",
     boxes: [
       { steps: [
-        t("Austen $= 20 \\times 2 + 3 \\times 5 = 40 + 15 = 55$"),
-        t("Newton $= 16 \\times 2 + 5 \\times 5 + 4 \\times (-3) = 32 + 25 - 12 = 45$"),
+        t("Austen $= 20 \\times 2 + 3 \\times 5$"),
+        t("$= 40 + 15$"),
+        t("$= 55$"),
+        t("Newton $= 16 \\times 2 + 5 \\times 5 + 4 \\times (-3)$"),
+        t("$= 32 + 25 - 12$"),
+        t("$= 45$"),
         t("Austen's point $(55) > $ Newton's point $(45)$."),
         t("Austen has the higher house point."),
       ] },
@@ -159,13 +178,18 @@ export const SOLUTIONS = [
     id: "q15",
     boxes: [
       { left: 255, w: 323, steps: [
-          t("(a) Maximum $= (+6) \\times 12 = \\underline{72}$"),
-          t("Minimum $= (-8) \\times 12 = \\underline{-96}$"),
+          t("(a) Maximum $= (+6) \\times 12$"),
+          t("$= \\underline{72}$"),
+          t("Minimum $= (-8) \\times 12$"),
+          t("$= \\underline{-96}$"),
         ] },
       { left: 40, w: 216, steps: [
           t("(b)(i) James $= (+4)\\times 3 + (+6)\\times 2 + (+4)\\times 3 + (-8)\\times 4$"),
-          t("$= 12 + 12 + 12 - 32 = \\underline{4}$"),
-          t("(ii) Ken or Leo at most $= (-8)\\times 5 + (+6)\\times 7 = -40 + 42 = 2$"),
+          t("$= 12 + 12 + 12 - 32$"),
+          t("$= \\underline{4}$"),
+          t("(ii) Ken or Leo at most $= (-8)\\times 5 + (+6)\\times 7$"),
+          t("$= -40 + 42$"),
+          t("$= 2$"),
           t("$2 < 4$, so James wins."),
         ] },
     ],
@@ -174,7 +198,8 @@ export const SOLUTIONS = [
     id: "q16",
     boxes: [
       { steps: [
-        t("(a) Difference $= (-4) - (-6) = \\underline{2}$"),
+        t("(a) Difference $= (-4) - (-6)$"),
+        t("$= \\underline{2}$"),
         t("(b) $= (-2) + 24 \\times (+2) + (-100)$"),
         t("$= -2 + 48 - 100$"),
         t("$= \\underline{-54}$"),
@@ -186,8 +211,10 @@ export const SOLUTIONS = [
     boxes: [
       { left: 273, w: 305, steps: [
           t("(a)(i) Jack $= |(300) - (-200)| + |(700) - (-200)|$"),
-          t("$= 500 + 900 = \\underline{1400\\,\\text{m}}$"),
-          t("(ii) Tommy $= |(700) - (-500)| = \\underline{1200\\,\\text{m}}$"),
+          t("$= 500 + 900$"),
+          t("$= \\underline{1400\\,\\text{m}}$"),
+          t("(ii) Tommy $= |(700) - (-500)|$"),
+          t("$= \\underline{1200\\,\\text{m}}$"),
         ] },
       { left: 40, w: 234, steps: [
           t("(b)(i) Jack: $\\frac{1400}{1.4} = 1000\\,\\text{s}$"),
