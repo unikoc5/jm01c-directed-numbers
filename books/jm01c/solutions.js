@@ -127,10 +127,10 @@ export const SOLUTIONS = [
     boxes: [{
       bare: true,
       steps: [
-        pin(271.0, 736.0, 577.0, 755.0, "(i) correct: $2$"),
-        pin(271.0, 756.0, 577.0, 775.0, "(ii) incorrect: $2$"),
-        pin(271.0, 776.0, 577.0, 795.0, "(iii) no answer: $1$"),
-        pin(271.0, 796.0, 577.0, 814.0, "(b) Marks $= (+2)\\times 2 + (-1)\\times 2 + 0\\times 1$  $= 4 - 2 = \\underline{2}$"),
+        pin(290, 736, 545, 754, "(i) correct: $2$"),
+        pin(290, 754, 545, 772, "(ii) incorrect: $2$"),
+        pin(290, 772, 545, 786, "(iii) no answer: $1$"),
+        pin(276, 788, 592, 806, "(b) Marks $= (+2)\\times 2 + (-1)\\times 2 + 0\\times 1 = 4 - 2 = \\underline{2}$"),
       ],
     }],
   },
